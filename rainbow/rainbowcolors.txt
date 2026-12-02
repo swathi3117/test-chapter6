@@ -1,1 +1,2 @@
-res is 1st color
+red is 1st color
+orange is the second color
